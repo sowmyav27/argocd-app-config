@@ -11,7 +11,7 @@ spec:
   source:
     path: ''
     repoURL: 'https://charts.loft.sh'
-    targetRevision: 0.28.0
+    targetRevision: 0.27.0
     chart: vcluster
     helm:
       releaseName: argocd

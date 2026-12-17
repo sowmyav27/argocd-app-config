@@ -1,4 +1,4 @@
-# Install and configure ArgoCD in a cluster
+# Install and configure ArgoCD in a cluster changes made
 1. To Install ArgoCD
 ```
 kubectl create namespace argocd

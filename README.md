@@ -1,5 +1,5 @@
 # Install and configure ArgoCD in a cluster changes made
-1. To Install ArgoCD
+1. To Install ArgoCD -- another change
 ```
 kubectl create namespace argocd
 kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
